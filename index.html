@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammed Shoheb | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #0f172a;
+    color: #fff;
+}
+
+/* NAVBAR */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+
+header h1{
+    font-size: 24px;
+    color: #38bdf8;
+}
+
+nav a{
+    color:#fff;
+    margin-left:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 10%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text p{
+    margin:15px 0;
+    line-height:1.6;
+    color:#cbd5f5;
+}
+
+.buttons a{
+    display:inline-block;
+    padding:10px 20px;
+    margin-right:10px;
+    border-radius:6px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#38bdf8;
+    color:#000;
+}
+
+.btn-primary:hover{
+    background:#0ea5e9;
+}
+
+.btn-outline{
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+}
+
+.btn-outline:hover{
+    background:#38bdf8;
+    color:#000;
+}
+
+/* IMAGE */
+.hero-img img{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 0 30px #38bdf8;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    margin-top:50px;
+    color:#94a3b8;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-img{
+        margin-top:20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mohd Shoheb</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Hello, I'm <span>Mohd Shoheb</span></h2>
+        <h3>Frontend Developer</h3>
+        <p>
+            I build responsive and modern websites using HTML, CSS, and JavaScript.
+            Passionate about clean UI, performance, and user experience.
+        </p>
+
+        <div class="buttons">
+            <a href="#" class="btn-primary">View Projects</a>
+            <a href="contact.html" class="btn-outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-img">
+        <img src="pho.png" alt="profile">
+    </div>
+</section>
+
+<footer>
+    © 2026 Mohd Shoheb | Portfolio
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Mohd Shoheb</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Navbar */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#020617;
+}
+
+header h2{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Main container */
+.container{
+    max-width:1200px;
+    margin:70px auto;
+    padding:20px;
+}
+
+.container h1{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+/* Project cards */
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(56,189,248,0.15);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(56,189,248,0.35);
+}
+
+.project-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+
+.project-card p{
+    color:#cbd5e1;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    padding:10px 18px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:60px;
+    background:#020617;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Mohd Shoheb</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+                <a href="projects.html">Projects</a>
+
+    </nav>
+</header>
+
+<div class="container">
+    <h1>My Projects</h1>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>
+                A modern responsive portfolio website built using HTML and CSS.
+                Includes multiple pages, smooth layout, and professional UI.
+            </p>
+            <a href="#" class="btn">Live Demo</a>
+            <a href="#" class="btn">GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Registration Form</h3>
+            <p>
+                Professional registration form with validation using HTML5.
+                Includes modern design and responsive layout.
+            </p>
+            <a href="#" class="btn">Live Demo</a>
+            <a href="#" class="btn">GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Landing Page</h3>
+            <p>
+                A clean and modern landing page design for business and travel websites.
+                Built with responsive UI and hover effects.
+            </p>
+            <a href="#" class="btn">Live Demo</a>
+            <a href="#" class="btn">GitHub</a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 Mohd Shoheb | All Rights Reserved
+</footer>
+
+</body>
+</html>
